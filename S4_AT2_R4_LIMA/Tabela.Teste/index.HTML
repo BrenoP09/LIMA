@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+</head>
+
+<body>
+    <h1>Minha Primeira Tabela</h1>
+    <fieldset>
+        <legend><strong>Dados do Cliente</strong></legend>
+        <form action="">
+            <label for="Nome">Nome:*</label>
+            <input type="text" name="nome" id="nome" placeholder="Digite Seu Nome" required>
+            <br><br>
+            <label for="Email">Email:*</label>
+            <input type="Text" name="email" id="email" placeholder="seuemail@gmail.com" required>
+            <br><br>
+            <label for="Tel">Telefone:*</label>
+            <input type="tel" name="telefone" id="telefone" placeholder="19 99999-9999" required>
+            <br><br>
+            <input type="submit" value="Enviar">
+        </form>
+    </fieldset>
+    <fieldset>
+        <legend>Configuração de Hardware</legend>
+        <label for="gpu">Escolha sua Placa De Vídeo</label>
+        <p>
+            <select name="gpu" id="gpu" required>
+                <option value="">Selecione uma GPU</option>
+                <option value="gtx1060">NVIDIA GTX 1060</option>
+                <option value="gtx1070">NVIDIA GTX 1070</option>
+                <option value="gtx108">NVIDIA GTX 1080</option>
+            </select>
+        </p>
+        <p>
+            <strong> Objetivo da Máquina</strong><br>
+            <input type="radio" name="Jogos" id="Jogos" value="Jogos" checked>
+            <label for="jogos">Jogos</label>
+        </p>
+        <p>
+            <input type="radio" name="Streaming" id="Streaming" value="Streaming">
+            <label for="Streaming">Streaming</label>
+        </p>
+        <p></p>
+        <input type="radio" name="Trabalho" id="Trabalho" value="Trabalho">
+        <label for="Trabalho">Edição de Videos</label>
+        </p>
+    </fieldset>
+
+
+    <table border="1">
+        <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+        </tr>
+        <tr>
+            <td>Wesley</td>
+            <td> 17</td>
+            <td>Sumaré</td>
+        </tr>
+        <tr>
+            <td>Naverdatchi</td>
+            <td> 42</td>
+            <td>Santus</td>
+        </tr>
+
+    </table>
+
+    <table border="12">
+        <tr>
+            <th><strong>Modelo</strong></th>
+            <th><strong>Processado</strong></th>
+            <th><strong>Placa de Vídeo</strong></th>
+            <th><strong>Memória RAM</strong></th>
+            <th><strong>Preço no Pix</strong></th>
+        </tr>
+        <tr>
+            <td><strong>Setup Entry</strong></td>
+            <td>Intel i5 / Rayzen 5</td>
+            <td>GTX 1650 4GB</td>
+            <td>16GB DDR4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><strong>Setup Beast (Destaque)</strong></td>
+            <td>Intel i7 / Rayzen 7</td>
+            <td>RTX 4060 Ti 8GB</td>
+            <td>32GB DDR5</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><strong>Setup Ultra</strong></td>
+            <td>Intel i9 / Rayzen 9</td>
+            <td>RTX 4090 24GB</td>
+            <td>64 GB DDR5</td>
+            <td></td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
