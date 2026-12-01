@@ -1,0 +1,29 @@
+.pagina-catalogo{
+    background-color: black;
+    color: #0d3a84;
+}
+#cabecalho-principal{
+    text-align: center;
+}
+#conteudo-principal{
+
+}
+#secao-listas{
+
+}
+#lista-categorias{
+    list-style-type: disc;
+}
+#sublista-categorias{
+    list-style-type: circle;
+}
+.lista-ranking{
+    list-style-type:decimal;
+    counter-reset: 3;
+}
+.glossario-tecnico{
+
+}
+dt{
+    font-weight: bold;
+}
